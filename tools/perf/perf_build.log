@@ -1,0 +1,41 @@
+  BUILD:   Doing 'make [33m-j4[m' parallel build
+[0;33mWarning[0m: Kernel ABI header differences:
+  diff -u tools/arch/x86/include/asm/cpufeatures.h arch/x86/include/asm/cpufeatures.h
+Makefile.config:906: Missing python setuptools, the python binding won't be built, please install python3-setuptools or equivalent
+
+Auto-detecting system features:
+...                                   dwarf: [ [32mon[m  ]
+...                      dwarf_getlocations: [ [32mon[m  ]
+...                                   glibc: [ [32mon[m  ]
+...                                  libbfd: [ [31mOFF[m ]
+...                          libbfd-buildid: [ [31mOFF[m ]
+...                                  libcap: [ [32mon[m  ]
+...                                  libelf: [ [32mon[m  ]
+...                                 libnuma: [ [32mon[m  ]
+...                  numa_num_possible_cpus: [ [32mon[m  ]
+...                                 libperl: [ [32mon[m  ]
+...                               libpython: [ [32mon[m  ]
+...                               libcrypto: [ [32mon[m  ]
+...                               libunwind: [ [32mon[m  ]
+...                      libdw-dwarf-unwind: [ [32mon[m  ]
+...                                    zlib: [ [32mon[m  ]
+...                                    lzma: [ [32mon[m  ]
+...                               get_cpuid: [ [32mon[m  ]
+...                                     bpf: [ [32mon[m  ]
+...                                  libaio: [ [32mon[m  ]
+...                                 libzstd: [ [32mon[m  ]
+
+  INSTALL libsubcmd_headers
+  INSTALL libsymbol_headers
+  INSTALL libperf_headers
+  INSTALL libapi_headers
+  LINK    libperf-jvmti.so
+  INSTALL libbpf_headers
+  PERF_VERSION = 6.8.rc4.g32ff2e3ec03d
+  GEN     perf-archive
+  GEN     perf-iostat
+  CC      util/string.o
+  CC      util/header.o
+  LD      util/perf-in.o
+  LD      perf-in.o
+  LINK    perf
